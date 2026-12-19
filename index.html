@@ -16,8 +16,12 @@ button{font:inherit;color:inherit}
 </style></head><body>
 
 <style>
-.hero{background:var(--acc);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;padding-block:28px}
+.hero{position:relative;color:#fff;background:linear-gradient(180deg,#a83f00 0%,#CC5500 45%,#e8892b 80%,#f2b84b 100%);overflow:hidden}
+.hero .wrap{position:relative;z-index:1}
+.hero svg.ridge{position:absolute;left:0;bottom:-1px;width:100%;height:72px;z-index:0}
+.hero .tag{margin:.35em 0 0;font-size:18px;opacity:.95}
+.hero h1{text-shadow:0 2px 8px rgba(0,0,0,.25)}
+.hero .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;padding-block:34px 70px}
 .hero img{width:120px;height:auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,.25))}
 .hero h1{font-size:clamp(34px,6vw,52px)}
 .hero p{margin:.4em 0 0;font-size:18px;max-width:46ch}
@@ -27,8 +31,9 @@ button{font:inherit;color:inherit}
 </style>
 <header class="hero"><div class="wrap">
 <img src="img/logo.png" alt="BouldArt by Team Poplor logo">
-<div><h1>BouldArt Gallery</h1></div>
-</div></header>
+<div><h1>BouldArt Gallery</h1><p class="tag">Climbing art by Team Poplor</p></div>
+</div>
+<svg class="ridge" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120V78l70-30 55 22 80-52 60 34 45-18 90 46 70-40 55 20 95-58 70 44 60-16 85 40 75-36 60 22 90-48 50 26 90-14v100z" fill="#5a2a12" opacity=".55"/><path d="M0 120V96l90-26 70 18 110-34 80 30 95-22 85 26 100-30 90 24 80-18 105 28 90-22 75 16 130-20v112z" fill="var(--bg)"/></svg></header>
 
 
 <style>
@@ -95,7 +100,7 @@ button{font:inherit;color:inherit}
 
 <script>
 {
-const items=[{"n": 1, "t": "Crimpy & Bright!", "c": "Holiday"}, {"n": 2, "t": "We Need a Bigger Car", "c": "Funny"}, {"n": 3, "t": "Whipper Lover", "c": "Funny"}, {"n": 4, "t": "A Crimp Cometh Before the Fall", "c": "Funny"}, {"n": 5, "t": "Hold Me", "c": "Funny"}, {"n": 6, "t": "The Magic Stick of Juggifying", "c": "Funny"}, {"n": 7, "t": "I'm Not Nervous. I'm Chalking.", "c": "Funny"}, {"n": 8, "t": "Zero Dark Thirty Club", "c": "Funny"}, {"n": 9, "t": "Chalk It Up to Awesomeness", "c": "Funny"}, {"n": 10, "t": "Climb Outdoors", "c": "Funny"}, {"n": 11, "t": "Li'l Crusher", "c": "Funny"}, {"n": 12, "t": "Hang in There", "c": "Funny"}, {"n": 13, "t": "Don't Look Down", "c": "Funny"}, {"n": 14, "t": "Strong Is Beautiful", "c": "Inspirational"}, {"n": 15, "t": "You Are Strong Enough (her)", "c": "Inspirational"}, {"n": 16, "t": "You Are Strong Enough (him)", "c": "Inspirational"}, {"n": 17, "t": "Problem Solver (her)", "c": "Inspirational"}, {"n": 18, "t": "Problem Solver (him)", "c": "Inspirational"}, {"n": 19, "t": "Rock Star (her)", "c": "Inspirational"}, {"n": 20, "t": "Rock Star (him)", "c": "Inspirational"}, {"n": 21, "t": "Climb On", "c": "Inspirational"}, {"n": 22, "t": "Girls Just Wanna Climb", "c": "Inspirational"}, {"n": 23, "t": "Partners in Climb", "c": "Inspirational"}, {"n": 24, "t": "Gravity I Defy Thee (moon)", "c": "Inspirational"}, {"n": 25, "t": "Gravity, I Defy Thee", "c": "Inspirational"}, {"n": 26, "t": "Defy Gravity", "c": "Inspirational"}, {"n": 27, "t": "Send Everything", "c": "Inspirational"}, {"n": 28, "t": "Dyno", "c": "Inspirational"}, {"n": 29, "t": "Climb (color)", "c": "Inspirational"}, {"n": 30, "t": "Climb (black & white)", "c": "Inspirational"}, {"n": 31, "t": "Annapolis Rock", "c": "Scenic"}, {"n": 32, "t": "The Crag Is Calling", "c": "Scenic"}];
+const items=[{"n": 1, "t": "Crimpy & Bright!", "c": "Holiday"}, {"n": 2, "t": "We Need a Bigger Car", "c": "Funny"}, {"n": 3, "t": "Whipper Lover", "c": "Funny"}, {"n": 4, "t": "A Crimp Cometh Before the Fall", "c": "Funny"}, {"n": 5, "t": "Hold Me", "c": "Funny"}, {"n": 6, "t": "The Magic Stick of Juggifying", "c": "Funny"}, {"n": 7, "t": "I'm Not Nervous. I'm Chalking.", "c": "Funny"}, {"n": 8, "t": "Zero Dark Thirty Club", "c": "Funny"}, {"n": 9, "t": "Chalk It Up to Awesomeness", "c": "Funny"}, {"n": 10, "t": "Climb Outdoors", "c": "Funny"}, {"n": 11, "t": "Li'l Crusher", "c": "Funny"}, {"n": 12, "t": "Hang in There", "c": "Funny"}, {"n": 13, "t": "Don't Look Down", "c": "Funny"}, {"n": 14, "t": "Strong Is Beautiful", "c": "Inspirational"}, {"n": 15, "t": "You Are Strong Enough", "c": "Inspirational"}, {"n": 16, "t": "You Are Strong Enough", "c": "Inspirational"}, {"n": 17, "t": "Problem Solver", "c": "Inspirational"}, {"n": 18, "t": "Problem Solver", "c": "Inspirational"}, {"n": 19, "t": "Rock Star", "c": "Inspirational"}, {"n": 20, "t": "Rock Star", "c": "Inspirational"}, {"n": 21, "t": "Climb On", "c": "Inspirational"}, {"n": 22, "t": "Girls Just Wanna Climb", "c": "Inspirational"}, {"n": 23, "t": "Partners in Climb", "c": "Inspirational"}, {"n": 24, "t": "Gravity I Defy Thee", "c": "Inspirational"}, {"n": 25, "t": "Gravity, I Defy Thee", "c": "Inspirational"}, {"n": 26, "t": "Defy Gravity", "c": "Inspirational"}, {"n": 27, "t": "Send Everything", "c": "Inspirational"}, {"n": 28, "t": "Dyno", "c": "Inspirational"}, {"n": 29, "t": "Climb (color)", "c": "Inspirational"}, {"n": 30, "t": "Climb (black & white)", "c": "Inspirational"}, {"n": 31, "t": "Annapolis Rock", "c": "Scenic"}, {"n": 32, "t": "The Crag Is Calling", "c": "Scenic"}];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
 let shown=items,cur=0;
