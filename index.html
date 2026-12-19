@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BouldArt Gallery</title>
-<meta name="claude:search" content="A simple gallery of 32 climbing-themed 5x7 art prints, each numbered to match a printed catalog. Visitors scroll the grid, tap a print to see it larger, and read how to order at the table. Looks like a clean art-portfolio page with an orange header and a bright grid of poster thumbnails.">
+<meta name="claude:search" content="A simple gallery of 32 climbing-themed 5x7 art prints, four bumper stickers and a personalized name print sample, each numbered to match a printed catalog. Visitors scroll the grid, tap a print to see it larger, and read how to order at the table. Looks like a clean art-portfolio page with an orange header and a bright grid of poster thumbnails.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fbf8f3,#16130f);--ink:light-dark(#1d1d1b,#f3ede4);--mute:light-dark(#5d574f,#b9b0a3);--card:light-dark(#fff,#221e19);--line:light-dark(#e4ddd2,#3a332b);--acc:#CC5500;--acc2:light-dark(#CC5500,#ff8a3d)}
@@ -50,6 +50,27 @@ button{font:inherit;color:inherit}
 .order .num{color:var(--acc2);font-weight:600}
 .cl{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px;margin-top:12px}.cl figure{margin:0;background:#fff;border-radius:8px;padding:4px;text-align:center}.cl img{width:100%;display:block}.cl figcaption{font-family:Oswald,sans-serif;font-weight:600;color:#CC5500;font-size:18px;line-height:1.2}
 </style>
+<style>
+.more{padding-block:8px 40px}
+.more h2{font-size:34px;margin:18px 0 14px}
+.stk{display:grid;gap:18px}
+.stk img{width:100%;display:block;border-radius:8px;border:1px solid var(--line)}
+.nm{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:24px;align-items:center}
+.nm img{width:100%;border-radius:10px;border:1px solid var(--line)}
+@media(max-width:560px){.nm{grid-template-columns:1fr}.nm img{max-width:240px}}
+</style>
+<section class="wrap more">
+<h2>Bumper stickers</h2>
+<div class="stk">
+<img src="stk/1.jpg" alt="Bumper sticker: The crag is calling, and I must go." loading="lazy">
+<img src="stk/2.jpg" alt="Bumper sticker: Caution: this vehicle stops at all roadside crags" loading="lazy">
+<img src="stk/3.jpg" alt="Bumper sticker: I'd rather be climbing." loading="lazy">
+<img src="stk/4.jpg" alt="Bumper sticker: In pads we trust" loading="lazy">
+</div>
+<h2>Personalized name prints</h2>
+<div class="nm"><img src="img/name-sample.jpg" alt="Sample personalized climber print" loading="lazy">
+<p>A climber print with any name you choose. Pick your climber and order at our table.</p></div>
+</section>
 <section class="order" id="order"><div class="wrap">
 <div><h2>How to order</h2>
 <ol><li>Find the print you want and note its <span class="num">#number</span>.</li>
