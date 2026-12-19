@@ -19,6 +19,8 @@ button{font:inherit;color:inherit}
 .hero{position:relative;color:#fff;background:linear-gradient(180deg,#a83f00 0%,#CC5500 45%,#e8892b 80%,#f2b84b 100%);overflow:hidden}
 .hero .wrap{position:relative;z-index:1}
 .hero svg.ridge{position:absolute;left:0;bottom:-1px;width:100%;height:72px;z-index:0}
+.hero .wrap.hd{display:flex;grid-template-columns:none;justify-content:center;padding-block:26px 64px}
+.hero .wrap.hd img{margin:0 auto;width:clamp(180px,38vw,300px);height:auto;display:block;filter:drop-shadow(0 4px 10px rgba(0,0,0,.3))}
 .hero .tag{margin:.35em 0 0;font-size:18px;opacity:.95}
 .hero h1{text-shadow:0 2px 8px rgba(0,0,0,.25)}
 .hero .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;padding-block:34px 70px}
@@ -29,9 +31,8 @@ button{font:inherit;color:inherit}
 .facts span{background:#fff;color:#1d1d1b;border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
 @media(max-width:560px){.hero .wrap{grid-template-columns:1fr;text-align:center}.hero img{margin:0 auto;width:96px}.facts{justify-content:center}.hero p{margin-inline:auto}}
 </style>
-<header class="hero"><div class="wrap">
-<img src="img/logo.png" alt="BouldArt by Team Poplor logo">
-<div><h1>BouldArt Gallery</h1><p class="tag">Climbing art by Team Poplor</p></div>
+<header class="hero"><div class="wrap hd">
+<h1><img src="img/logo.png" alt="BouldArt by Team Poplor"></h1>
 </div>
 <svg class="ridge" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120V78l70-30 55 22 80-52 60 34 45-18 90 46 70-40 55 20 95-58 70 44 60-16 85 40 75-36 60 22 90-48 50 26 90-14v100z" fill="#5a2a12" opacity=".55"/><path d="M0 120V96l90-26 70 18 110-34 80 30 95-22 85 26 100-30 90 24 80-18 105 28 90-22 75 16 130-20v112z" fill="var(--bg)"/></svg></header>
 
