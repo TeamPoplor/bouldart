@@ -46,7 +46,14 @@ button{font:inherit;color:inherit}
 .tile strong{font-family:Oswald,sans-serif;font-weight:500;font-size:18px;line-height:1.2}
 .tile small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
 </style>
-<main class="wrap"><div id="grid"></div></main>
+<style>
+.sec{font-size:34px;margin:6px 0 4px}
+.sec span{font-family:Inter,sans-serif;font-weight:400;font-size:18px;color:var(--mute)}
+.how{margin:0 0 4px;max-width:70ch;color:var(--ink)}
+.how .num{color:var(--acc2)}
+</style>
+<main class="wrap" style="padding-top:22px"><h2 class="sec">Climbspiration <span>(AKA climbing-themed prints)</span></h2>
+<p class="how">Order at our table: write the print's <b class="num">#number</b> on the Special Orders sheet. $5 each, pay when you order, pick up Tuesday, Dec. 22, 2:00–7:30 PM at the gym.</p><div id="grid"></div></main>
 
 <style>
 .order{background:var(--card);border-block:1px solid var(--line)}
@@ -58,7 +65,7 @@ button{font:inherit;color:inherit}
 </style>
 <style>
 .more{padding-block:8px 40px}
-.more h2{font-size:34px;margin:18px 0 14px}
+.more h2{margin:26px 0 4px}.more .how{margin-bottom:14px}
 .stk{display:grid;gap:18px}
 .stk img{width:100%;display:block;border-radius:8px;border:1px solid var(--line)}
 .nm{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:24px;align-items:center}
@@ -66,24 +73,18 @@ button{font:inherit;color:inherit}
 @media(max-width:560px){.nm{grid-template-columns:1fr}.nm img{max-width:240px}}
 </style>
 <section class="wrap more">
-<h2>Bumper stickers</h2>
+<h2 class="sec">For Your Cragmobile <span>(AKA bumper stickers)</span></h2>
+<p class="how">Available at our table.</p>
 <div class="stk">
 <img src="stk/1.jpg" alt="Bumper sticker: The crag is calling, and I must go." loading="lazy">
 <img src="stk/2.jpg" alt="Bumper sticker: Caution: this vehicle stops at all roadside crags" loading="lazy">
 <img src="stk/3.jpg" alt="Bumper sticker: I'd rather be climbing." loading="lazy">
 <img src="stk/4.jpg" alt="Bumper sticker: In pads we trust" loading="lazy">
 </div>
-<h2>Personalized name prints</h2>
+<h2 class="sec">ABoulderYou <span>(AKA personalized name prints)</span></h2>
 <div class="nm"><img src="img/name-sample.jpg" alt="Sample personalized climber print" loading="lazy">
-<p>A climber print with any name you choose. Pick your climber and order at our table.</p></div>
+<p class="how">A climber print with any name you choose. Order at our table: pick a climber, tell us the name, and pay when you order ($5). Pick up Tuesday, Dec. 22, 2:00–7:30 PM at the gym.</p></div>
 </section>
-<section class="order" id="order"><div class="wrap">
-<div><h2>How to order</h2>
-<ol><li>Find the print you want and note its <span class="num">#number</span>.</li>
-<li>Stop by our table and write it on the Special Orders sheet.</li>
-<li>Pay when you order: $5 per print, cash or Venmo.</li>
-<li>Pick it up Tuesday, Dec. 22, 2:00–7:30 PM at the gym.</li></ol></div>
-</div></section>
 <footer class="wrap" style="padding-block:24px;color:var(--mute);font-size:14px">© 2026 Team Poplor · BouldArt</footer>
 
 <style>
